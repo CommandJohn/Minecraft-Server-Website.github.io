@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://commandjohn.github.io/Minecraft-Server-Website.github.io/sitemap.xml
