@@ -7,17 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 The Bingus SMP</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://commandjohn.github.io/Minecraft-Server-Website.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
-    
-    <item>
-      <title>Maintenance</title>
-      <link>https://commandjohn.github.io/Minecraft-Server-Website.github.io/categories/maintenance/</link>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://commandjohn.github.io/Minecraft-Server-Website.github.io/categories/maintenance/</guid>
-      <description></description>
-      
-    </item>
+    <atom:link href="https://commandjohn.github.io/Minecraft-Server-Website.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
     
   </channel>
 </rss>
