@@ -3,75 +3,81 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/</loc>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/</loc>
+    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/posts/new-year-and-teaser/</loc>
+    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/posts/</loc>
+    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/posts/new-website/</loc>
     <lastmod>2026-12-23T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/posts/new-website/</loc>
-    <lastmod>2026-12-23T00:00:00+00:00</lastmod>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/before_seasons_gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/posts/</loc>
-    <lastmod>2026-12-23T00:00:00+00:00</lastmod>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/season_1_gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/before_seasons_gallery/</loc>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/season_10_gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/season_1_gallery/</loc>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/season_4_gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/season_10_gallery/</loc>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/season_4_mini_edition_gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/season_4_gallery/</loc>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/season_5_gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/season_4_mini_edition_gallery/</loc>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/season_6_gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/season_5_gallery/</loc>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/season_7_gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/season_6_gallery/</loc>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/season_8_gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/season_7_gallery/</loc>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/season_9_gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/season_8_gallery/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/season_9_gallery/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://commandjohn.github.io/Minecraft-Server-Website.github.io/gallery/</loc>
+    <loc>http://localhost:1313/Minecraft-Server-Website.github.io/gallery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
